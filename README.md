@@ -1,0 +1,16 @@
+# PreCompiled Version for GNU Screen 4.5.0 Privilege Escalation
+### Description
+This script utilizes precompiled binaries to eliminate the need for on-target compilation. This ensures the exploit remains functional even on hardened systems where development tools like gcc are unavailable.
+
+Note: The included libhax.so and rootshell binaries are provided for reference only
+
+### Usage
+`./screen4.5.0-exploit.sh`
+
+Note: A full TTY may not be spawned automatically. Execute `whoami` to verify that the privilege escalation was successful.
+
+### Result
+
+### Disclaimer
+This is only for educational purpose. Only use this script when you have permission to.
+
